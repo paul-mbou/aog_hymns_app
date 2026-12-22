@@ -1,0 +1,1180 @@
+{
+  "@@locale": "en",
+  "appTitle": "Assemblies of God",
+  "@appTitle": {
+    "description": "App title."
+  },
+  "hymnalsTitle": "Hymnals",
+  "@hymnalsTitle": {
+    "description": "Hymnals title."
+  },
+  "appBrandTagline": "HYMNS • OFFICIAL",
+  "@appBrandTagline": {
+    "description": "App brand tagline."
+  },
+  "detailBrandTitle": "ASSEMBLIES OF GOD",
+  "@detailBrandTitle": {
+    "description": "Organization name on the hymn detail watermark."
+  },
+  "detailBrandSubtitle": "Hymns • Official",
+  "@detailBrandSubtitle": {
+    "description": "Product line under the organization name on the hymn detail watermark."
+  },
+  "settingsTooltip": "Settings",
+  "@settingsTooltip": {
+    "description": "Settings tooltip."
+  },
+  "couldNotLoadHymns": "Could not load hymns. Try again.",
+  "@couldNotLoadHymns": {
+    "description": "Could not load hymns."
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry."
+  },
+  "searchTitle": "Search",
+  "@searchTitle": {
+    "description": "Search title."
+  },
+  "searchHint": "Search by number, title, lyrics or author",
+  "@searchHint": {
+    "description": "Search hint."
+  },
+  "scrollToTop": "Back to top",
+  "@scrollToTop": {
+    "description": "Scroll to top."
+  },
+  "favoritesTitle": "Favorites",
+  "@favoritesTitle": {
+    "description": "Favorites title."
+  },
+  "favoritesEmpty": "No favorites yet.\nAdd songs from the list to see them here.",
+  "@favoritesEmpty": {
+    "description": "Favorites empty."
+  },
+  "splashOrganizationName": "Assemblies of God • Official",
+  "@splashOrganizationName": {
+    "description": "Splash organization name."
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Settings title."
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Nav home."
+  },
+  "navFavorites": "Favorites",
+  "@navFavorites": {
+    "description": "Nav favorites."
+  },
+  "navSettings": "Settings",
+  "@navSettings": {
+    "description": "Nav settings."
+  },
+  "languageFrench": "Français",
+  "@languageFrench": {
+    "description": "Language french."
+  },
+  "languageEnglish": "English",
+  "@languageEnglish": {
+    "description": "Language english."
+  },
+  "hymnNoTranslation": "This hymn is not available in the other language yet.",
+  "@hymnNoTranslation": {
+    "description": "Hymn no translation."
+  },
+  "allHymnsOffline": "ALL HYMNS · OFFLINE",
+  "@allHymnsOffline": {
+    "description": "All hymns offline."
+  },
+  "untitledHymn": "Untitled",
+  "@untitledHymn": {
+    "description": "Untitled hymn."
+  },
+  "noSearchResults": "No hymns match your search.",
+  "@noSearchResults": {
+    "description": "No search results."
+  },
+  "addToFavorites": "Add to favorites",
+  "@addToFavorites": {
+    "description": "Add to favorites."
+  },
+  "removeFromFavorites": "Remove from favorites",
+  "@removeFromFavorites": {
+    "description": "Remove from favorites."
+  },
+  "appearanceSection": "Appearance",
+  "@appearanceSection": {
+    "description": "Appearance section."
+  },
+  "remindersSection": "Reminders",
+  "@remindersSection": {
+    "description": "Reminders section."
+  },
+  "praiseRemindersTitle": "Praise reminders",
+  "@praiseRemindersTitle": {
+    "description": "Praise reminders title."
+  },
+  "praiseRemindersSubtitle": "Two daily notifications (5:00 and 17:00) with encouragement and hymn suggestions matched to your mood.",
+  "@praiseRemindersSubtitle": {
+    "description": "Praise reminders subtitle."
+  },
+  "fcmAnnouncementsTitle": "Important announcements",
+  "@fcmAnnouncementsTitle": {
+    "description": "Fcm announcements title."
+  },
+  "fcmAnnouncementsSubtitle": "Push notifications for app and hymnbook updates.",
+  "@fcmAnnouncementsSubtitle": {
+    "description": "Fcm announcements subtitle."
+  },
+  "audioNowPlaying": "Now playing",
+  "@audioNowPlaying": {
+    "description": "Audio now playing."
+  },
+  "audioReadyToPlay": "Ready to play",
+  "@audioReadyToPlay": {
+    "description": "Audio ready to play."
+  },
+  "audioTapToDownload": "Tap to download",
+  "@audioTapToDownload": {
+    "description": "Audio tap to download."
+  },
+  "audioDownloading": "Downloading…",
+  "@audioDownloading": {
+    "description": "Audio downloading."
+  },
+  "dataSection": "Data",
+  "@dataSection": {
+    "description": "Data section."
+  },
+  "legalSection": "Legal",
+  "@legalSection": {
+    "description": "Legal section."
+  },
+  "supportSection": "Support",
+  "@supportSection": {
+    "description": "Support section."
+  },
+  "settingsUnlockTitle": "Unlock hymnbook",
+  "@settingsUnlockTitle": {
+    "description": "Settings unlock title."
+  },
+  "settingsUnlockSubtitle": "One-time purchase. Hymns stay available offline.",
+  "@settingsUnlockSubtitle": {
+    "description": "Settings unlock subtitle."
+  },
+  "settingsUnlockActiveSubtitle": "Unlocked on this device.",
+  "@settingsUnlockActiveSubtitle": {
+    "description": "Settings unlock active subtitle."
+  },
+  "privacyPolicyTitle": "Privacy Policy",
+  "@privacyPolicyTitle": {
+    "description": "Privacy policy title."
+  },
+  "privacyPolicySubtitle": "How we collect, use, and protect your data.",
+  "@privacyPolicySubtitle": {
+    "description": "Privacy policy subtitle."
+  },
+  "privacyPolicyOpenFailed": "Could not open the privacy policy. Check your connection.",
+  "@privacyPolicyOpenFailed": {
+    "description": "Privacy policy open failed."
+  },
+  "brightness": "Brightness",
+  "@brightness": {
+    "description": "Brightness."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Theme light."
+  },
+  "themeSystem": "System",
+  "@themeSystem": {
+    "description": "Theme system."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Theme dark."
+  },
+  "fontSize": "Font Size",
+  "@fontSize": {
+    "description": "Font size."
+  },
+  "fontSizePt": "{size} pt",
+  "@fontSizePt": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "fontPreviewSample": "Amazing grace, how sweet the sound",
+  "@fontPreviewSample": {
+    "description": "Font preview sample."
+  },
+  "fontFamily": "Font Family",
+  "@fontFamily": {
+    "description": "Font family."
+  },
+  "refreshHymnsTitle": "Reload hymns",
+  "@refreshHymnsTitle": {
+    "description": "Refresh hymns title."
+  },
+  "refreshHymnsSubtitle": "Reload the bundled offline hymn catalog.",
+  "@refreshHymnsSubtitle": {
+    "description": "Refresh hymns subtitle."
+  },
+  "clearDataTitle": "Clear downloaded data",
+  "@clearDataTitle": {
+    "description": "Clear data title."
+  },
+  "clearDataSubtitle": "Remove downloaded audio and sheet music from this device. Lyrics stay available offline.",
+  "@clearDataSubtitle": {
+    "description": "Clear data subtitle."
+  },
+  "clearDataDialogTitle": "Clear downloaded data?",
+  "@clearDataDialogTitle": {
+    "description": "Clear data dialog title."
+  },
+  "clearDataDialogMessage": "This deletes downloaded audio and sheet music. The hymn lyrics stay on this device.",
+  "@clearDataDialogMessage": {
+    "description": "Clear data dialog message."
+  },
+  "clear": "Clear",
+  "@clear": {
+    "description": "Clear."
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel."
+  },
+  "hymnsUpdatedSuccess": "Hymn catalog reloaded.",
+  "@hymnsUpdatedSuccess": {
+    "description": "Hymns updated success."
+  },
+  "couldNotReachServer": "Could not reach server. Showing cached data.",
+  "@couldNotReachServer": {
+    "description": "Could not reach server."
+  },
+  "pullToRefreshHint": "Pull down to refresh",
+  "@pullToRefreshHint": {
+    "description": "Pull to refresh hint."
+  },
+  "downloadedDataCleared": "Downloaded data cleared.",
+  "@downloadedDataCleared": {
+    "description": "Downloaded data cleared."
+  },
+  "failedToClearData": "Failed to clear some data. Please try again.",
+  "@failedToClearData": {
+    "description": "Failed to clear data."
+  },
+  "lyricsTab": "Lyrics",
+  "@lyricsTab": {
+    "description": "Lyrics tab."
+  },
+  "sheetMusicTab": "Score",
+  "@sheetMusicTab": {
+    "description": "Sheet music tab."
+  },
+  "projectionTab": "Projection",
+  "@projectionTab": {
+    "description": "Projection tab."
+  },
+  "songHistoryTab": "History",
+  "@songHistoryTab": {
+    "description": "Song history tab."
+  },
+  "songHistoryComingSoonTitle": "Song history coming soon",
+  "@songHistoryComingSoonTitle": {
+    "description": "Song history coming soon title."
+  },
+  "songHistoryComingSoonBody": "The story behind this hymn is not available yet. It will appear here once published.",
+  "@songHistoryComingSoonBody": {
+    "description": "Song history coming soon body."
+  },
+  "composedLabel": "Composed",
+  "@composedLabel": {
+    "description": "Composed label."
+  },
+  "keyLabel": "Key",
+  "@keyLabel": {
+    "description": "Key label."
+  },
+  "notAvailable": "N/A",
+  "@notAvailable": {
+    "description": "Not available."
+  },
+  "chorusLabel": "Chorus:",
+  "@chorusLabel": {
+    "description": "Chorus label."
+  },
+  "chorusSectionLabel": "Chorus",
+  "@chorusSectionLabel": {
+    "description": "Chorus section label."
+  },
+  "verseLabel": "Verse {number}",
+  "@verseLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "projectionFullscreenHint": "Fullscreen mode for video projector",
+  "@projectionFullscreenHint": {
+    "description": "Projection fullscreen hint."
+  },
+  "projectionEmpty": "No lyrics available for projection.",
+  "@projectionEmpty": {
+    "description": "Projection empty."
+  },
+  "projectionSlideIndicator": "{current} / {total}",
+  "@projectionSlideIndicator": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "projectionTapToFullscreen": "Tap to open fullscreen",
+  "@projectionTapToFullscreen": {
+    "description": "Projection tap to fullscreen."
+  },
+  "closeProjection": "Close",
+  "@closeProjection": {
+    "description": "Close projection."
+  },
+  "pinchToZoom": "Pinch to zoom",
+  "@pinchToZoom": {
+    "description": "Pinch to zoom."
+  },
+  "pinchToZoomPdf": "Swipe sideways to turn pages · pinch to zoom",
+  "@pinchToZoomPdf": {
+    "description": "Pinch to zoom pdf."
+  },
+  "sheetMusicHeading": "Sheet Music",
+  "@sheetMusicHeading": {
+    "description": "Sheet music heading."
+  },
+  "partitionSavedLocal": "Sheet music saved on this device. Tap to open in another app.",
+  "@partitionSavedLocal": {
+    "description": "Partition saved local."
+  },
+  "partitionTapDownload": "Tap to download the sheet music.",
+  "@partitionTapDownload": {
+    "description": "Partition tap download."
+  },
+  "partitionNone": "No sheet music available for this hymn.",
+  "@partitionNone": {
+    "description": "Partition none."
+  },
+  "openExternally": "Open externally",
+  "@openExternally": {
+    "description": "Open externally."
+  },
+  "download": "Download",
+  "@download": {
+    "description": "Download."
+  },
+  "previousPage": "Previous page",
+  "@previousPage": {
+    "description": "Previous page."
+  },
+  "nextPage": "Next page",
+  "@nextPage": {
+    "description": "Next page."
+  },
+  "couldNotDisplayImage": "Could not display this image.",
+  "@couldNotDisplayImage": {
+    "description": "Could not display image."
+  },
+  "couldNotDisplayPdf": "Could not display this PDF.\n{error}",
+  "@couldNotDisplayPdf": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotOpenFile": "Could not open file: {error}",
+  "@couldNotOpenFile": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadFailedGeneric": "Download failed. Please try again later.",
+  "@downloadFailedGeneric": {
+    "description": "Download failed generic."
+  },
+  "corruptFileRedownloading": "Corrupt file removed. Re-downloading…",
+  "@corruptFileRedownloading": {
+    "description": "Corrupt file redownloading."
+  },
+  "audioCouldNotPlay": "Audio file could not be played.",
+  "@audioCouldNotPlay": {
+    "description": "Audio could not play."
+  },
+  "errorNoFileForHymn": "No file available for this hymn yet.",
+  "@errorNoFileForHymn": {
+    "description": "Error no file for hymn."
+  },
+  "errorInvalidDownloadLink": "The download link is invalid. Please contact support.",
+  "@errorInvalidDownloadLink": {
+    "description": "Error invalid download link."
+  },
+  "errorNoInternet": "No internet connection. Please try again when online.",
+  "@errorNoInternet": {
+    "description": "Error no internet."
+  },
+  "errorDownloadForbidden": "Download not allowed. The file is restricted.",
+  "@errorDownloadForbidden": {
+    "description": "Error download forbidden."
+  },
+  "errorFileNotFound": "File not found. It may have been moved or deleted.",
+  "@errorFileNotFound": {
+    "description": "Error file not found."
+  },
+  "errorDownloadFailed": "Download failed. Please try again later.",
+  "@errorDownloadFailed": {
+    "description": "Error download failed."
+  },
+  "welcomeTitle": "Welcome to Sacred\nEchoes",
+  "@welcomeTitle": {
+    "description": "Welcome title."
+  },
+  "welcomeSubtitle": "Explore a vast collection of hymns and songs to enrich your spiritual journey.",
+  "@welcomeSubtitle": {
+    "description": "Welcome subtitle."
+  },
+  "welcomeStartExploring": "Start Exploring",
+  "@welcomeStartExploring": {
+    "description": "Welcome start exploring."
+  },
+  "welcomeLogIn": "Log In",
+  "@welcomeLogIn": {
+    "description": "Welcome log in."
+  },
+  "labelAuthor": "Author:",
+  "@labelAuthor": {
+    "description": "Label author."
+  },
+  "labelKey": "Key:",
+  "@labelKey": {
+    "description": "Label key."
+  },
+  "payWallTitle": "Keep the hymnbook",
+  "@payWallTitle": {
+    "description": "Pay wall title."
+  },
+  "payWallBody": "Assemblies of God includes the full offline hymnbook.",
+  "@payWallBody": {
+    "description": "Pay wall body."
+  },
+  "payWallPurchase": "Unlock hymnbook",
+  "@payWallPurchase": {
+    "description": "Pay wall purchase."
+  },
+  "payWallAuthenticating": "Signing in…",
+  "@payWallAuthenticating": {
+    "description": "Pay wall authenticating."
+  },
+  "payWallLoading": "Loading…",
+  "@payWallLoading": {
+    "description": "Pay wall loading."
+  },
+  "payWallAlreadyPurchased": "Already purchased?",
+  "@payWallAlreadyPurchased": {
+    "description": "Pay wall already purchased."
+  },
+  "payWallAlreadyUnlockedTitle": "Hymnbook unlocked",
+  "@payWallAlreadyUnlockedTitle": {
+    "description": "Pay wall already unlocked title."
+  },
+  "payWallAlreadyUnlockedBody": "Thank you for your purchase. All hymns stay available on this device, even without internet.",
+  "@payWallAlreadyUnlockedBody": {
+    "description": "Pay wall already unlocked body."
+  },
+  "payWallAlreadyUnlockedClose": "Got it",
+  "@payWallAlreadyUnlockedClose": {
+    "description": "Pay wall already unlocked close."
+  },
+  "payWallRestore": "Restore purchases",
+  "@payWallRestore": {
+    "description": "Pay wall restore."
+  },
+  "payWallRestoreInProgress": "Restoring…",
+  "@payWallRestoreInProgress": {
+    "description": "Pay wall restore in progress."
+  },
+  "payWallStoreUnavailable": "In-app purchases are not available on this device.",
+  "@payWallStoreUnavailable": {
+    "description": "Pay wall store unavailable."
+  },
+  "payWallProductLoadError": "Could not load product information. Please try again later.",
+  "@payWallProductLoadError": {
+    "description": "Pay wall product load error."
+  },
+  "payWallProductNotFound": "The purchase product is not configured in the store yet.",
+  "@payWallProductNotFound": {
+    "description": "Pay wall product not found."
+  },
+  "payWallPurchaseStartFailed": "Could not start the payment. Check your internet connection and try again.",
+  "@payWallPurchaseStartFailed": {
+    "description": "Pay wall purchase start failed."
+  },
+  "payWallPurchaseFailed": "Payment could not be completed. Check your internet connection and that your payment method has enough funds. With Mobile Money, approve the request on your phone when prompted. If you were charged, wait a few minutes and tap Restore purchases before trying again.",
+  "@payWallPurchaseFailed": {
+    "description": "Pay wall purchase failed."
+  },
+  "payWallRestoreFailed": "Could not restore purchases. Please try again.",
+  "@payWallRestoreFailed": {
+    "description": "Pay wall restore failed."
+  },
+  "authRequired": "Sign in with Google first.",
+  "@authRequired": {
+    "description": "Auth required."
+  },
+  "deviceLimit": "Too many devices for this account. Contact support.",
+  "@deviceLimit": {
+    "description": "Device limit."
+  },
+  "directAuthSignedIn": "Signed in. You can unlock or restore.",
+  "@directAuthSignedIn": {
+    "description": "Direct auth signed in."
+  },
+  "directAuthSignedInAs": "Signed in as {email}",
+  "@directAuthSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "directAuthGoogleCta": "Continue with Google",
+  "@directAuthGoogleCta": {
+    "description": "Direct auth google cta."
+  },
+  "directAuthGoogleSubtitle": "Required to unlock and restore on a new device.",
+  "@directAuthGoogleSubtitle": {
+    "description": "Direct auth google subtitle."
+  },
+  "directAuthSignOut": "Sign out",
+  "@directAuthSignOut": {
+    "description": "Direct auth sign out."
+  },
+  "directAuthFailed": "Sign-in failed. Please try again.",
+  "@directAuthFailed": {
+    "description": "Direct auth failed."
+  },
+  "directMoMoTitle": "Pay with Mobile Money",
+  "@directMoMoTitle": {
+    "description": "Direct mo mo title."
+  },
+  "directMoMoSubtitle": "Choose your operator and enter the phone number linked to your MoMo wallet. Confirm the payment on your phone when prompted.",
+  "@directMoMoSubtitle": {
+    "description": "Direct mo mo subtitle."
+  },
+  "directMoMoOperatorLabel": "Mobile Money operator",
+  "@directMoMoOperatorLabel": {
+    "description": "Direct mo mo operator label."
+  },
+  "directMoMoPhoneLabel": "MoMo phone number",
+  "@directMoMoPhoneLabel": {
+    "description": "Direct mo mo phone label."
+  },
+  "directMoMoPhoneHint": "6XX XXX XXX",
+  "@directMoMoPhoneHint": {
+    "description": "Direct mo mo phone hint."
+  },
+  "directMoMoPayCta": "Pay now",
+  "@directMoMoPayCta": {
+    "description": "Direct mo mo pay cta."
+  },
+  "directMoMoPayCtaWithAmount": "Pay - {amount}",
+  "@directMoMoPayCtaWithAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoInvalidPhone": "Enter a valid Cameroon mobile number (9 digits starting with 6).",
+  "@directMoMoInvalidPhone": {
+    "description": "Direct mo mo invalid phone."
+  },
+  "directMoMoInvalidPhoneOperator": "This number does not match {operator}. Check the operator and number.",
+  "@directMoMoInvalidPhoneOperator": {
+    "placeholders": {
+      "operator": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoProvidersFailed": "Could not load payment operators. Check your connection and try again.",
+  "@directMoMoProvidersFailed": {
+    "description": "Direct mo mo providers failed."
+  },
+  "directMoMoNoProviders": "No Mobile Money operators are available for your account yet.",
+  "@directMoMoNoProviders": {
+    "description": "Direct mo mo no providers."
+  },
+  "directMoMoConfirmOnPhone": "Confirm the payment on your phone…",
+  "@directMoMoConfirmOnPhone": {
+    "description": "Direct mo mo confirm on phone."
+  },
+  "directMoMoConfirmCountdown": "Confirm on your phone… {time} left",
+  "@directMoMoConfirmCountdown": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoWaitInitiating": "Sending the payment request to your operator…",
+  "@directMoMoWaitInitiating": {
+    "description": "Direct mo mo wait initiating."
+  },
+  "directMoMoWaitInitiatingShort": "Sending request…",
+  "@directMoMoWaitInitiatingShort": {
+    "description": "Direct mo mo wait initiating short."
+  },
+  "directMoMoWaitUssd": "Check your phone: a MoMo confirmation (USSD or notification) should appear. Enter your PIN to approve.",
+  "@directMoMoWaitUssd": {
+    "description": "Direct mo mo wait ussd."
+  },
+  "directMoMoWaitUssdTime": "{time} left to confirm on your phone",
+  "@directMoMoWaitUssdTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoWaitVerifying": "We're confirming your payment with the operator. This usually takes 1 to 2 minutes — please keep the app open.",
+  "@directMoMoWaitVerifying": {
+    "description": "Direct mo mo wait verifying."
+  },
+  "directMoMoWaitVerifyingShort": "Confirming payment…",
+  "@directMoMoWaitVerifyingShort": {
+    "description": "Direct mo mo wait verifying short."
+  },
+  "directMoMoWaitVerifyingTime": "Verification in progress… {time} remaining",
+  "@directMoMoWaitVerifyingTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoTimeout": "Confirmation is taking longer than expected. If you already approved on your phone, do not pay again — verification continues automatically in the background, or tap Restore purchases in a moment.",
+  "@directMoMoTimeout": {
+    "description": "Direct mo mo timeout."
+  },
+  "directMoMoCancelled": "The Mobile Money request was cancelled. No amount was debited — you can try again whenever you're ready.",
+  "@directMoMoCancelled": {
+    "description": "Direct mo mo cancelled."
+  },
+  "directMoMoUnreachable": "Could not reach the payment server. Check your internet connection — if you already confirmed on your phone, verification will continue automatically once you're back online.",
+  "@directMoMoUnreachable": {
+    "description": "Direct mo mo unreachable."
+  },
+  "softMigrateBody": "Pay with Mobile Money: install the Africa edition.",
+  "@softMigrateBody": {
+    "description": "Soft migrate body."
+  },
+  "softMigrateCta": "Download",
+  "@softMigrateCta": {
+    "description": "Soft migrate cta."
+  },
+  "directUpdateTitle": "Update available",
+  "@directUpdateTitle": {
+    "description": "Direct update title."
+  },
+  "directUpdateBody": "A new version is ready. Download and install it now?",
+  "@directUpdateBody": {
+    "description": "Direct update body."
+  },
+  "directUpdateLater": "Later",
+  "@directUpdateLater": {
+    "description": "Direct update later."
+  },
+  "directUpdateNow": "Update",
+  "@directUpdateNow": {
+    "description": "Direct update now."
+  },
+  "directUpdateDownloadingTitle": "Downloading update",
+  "@directUpdateDownloadingTitle": {
+    "description": "Title of the direct update progress dialog."
+  },
+  "directUpdateDownloadingBody": "You can keep using the app. The download continues in the background, even if you close it.",
+  "@directUpdateDownloadingBody": {
+    "description": "Explains that the APK download keeps running in background."
+  },
+  "directUpdateProgress": "{percent}%",
+  "@directUpdateProgress": {
+    "description": "Download progress percentage.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "directUpdateWaitingNetwork": "Waiting for a connection…",
+  "@directUpdateWaitingNetwork": {
+    "description": "Shown when the update download is paused (no network)."
+  },
+  "directUpdateHide": "Continue in background",
+  "@directUpdateHide": {
+    "description": "Hides the progress dialog; download keeps going."
+  },
+  "directUpdateReadyTitle": "Update ready",
+  "@directUpdateReadyTitle": {
+    "description": "Title when the new APK is downloaded and verified."
+  },
+  "directUpdateReadyBody": "The new version has been downloaded. Install it now?",
+  "@directUpdateReadyBody": {
+    "description": "Body when the new APK is ready to install."
+  },
+  "directUpdateInstall": "Install",
+  "@directUpdateInstall": {
+    "description": "Install the downloaded update."
+  },
+  "directUpdatePermissionTitle": "Allow app updates",
+  "@directUpdatePermissionTitle": {
+    "description": "Title asking to allow installing unknown apps."
+  },
+  "directUpdatePermissionBody": "To install updates, allow this app to install apps in the next screen, then come back here.",
+  "@directUpdatePermissionBody": {
+    "description": "Explains the 'install unknown apps' permission."
+  },
+  "directUpdateOpenSettings": "Open settings",
+  "@directUpdateOpenSettings": {
+    "description": "Opens the install-unknown-apps settings."
+  },
+  "directUpdateFailed": "The update could not be downloaded. Check your connection and try again, or download it from the website.",
+  "@directUpdateFailed": {
+    "description": "Direct update download failed."
+  },
+  "directUpdateInstallFailed": "The update could not be installed. Try again, or download it from the website.",
+  "@directUpdateInstallFailed": {
+    "description": "Direct update install failed or was cancelled."
+  },
+  "directUpdateRetry": "Try again",
+  "@directUpdateRetry": {
+    "description": "Retry the direct update."
+  },
+  "directUpdateWebsite": "Website",
+  "@directUpdateWebsite": {
+    "description": "Open the website APK download as fallback."
+  },
+  "directUninstallPlayTitle": "Remove the old app?",
+  "@directUninstallPlayTitle": {
+    "description": "Direct uninstall play title."
+  },
+  "directUninstallPlayBody": "You can uninstall the Play Store version of Assemblies of God to free space.",
+  "@directUninstallPlayBody": {
+    "description": "Direct uninstall play body."
+  },
+  "directUninstallPlayCta": "Uninstall",
+  "@directUninstallPlayCta": {
+    "description": "Direct uninstall play cta."
+  },
+  "paymentProcessing": "Processing purchase…",
+  "@paymentProcessing": {
+    "description": "Payment processing."
+  },
+  "paymentSuccessTitle": "Purchases restored",
+  "@paymentSuccessTitle": {
+    "description": "Payment success title."
+  },
+  "paymentSuccessBody": "Your hymnbook access has been restored on this device, including offline.",
+  "@paymentSuccessBody": {
+    "description": "Payment success body."
+  },
+  "paymentSuccessContinue": "Continue",
+  "@paymentSuccessContinue": {
+    "description": "Payment success continue."
+  },
+  "purchaseReceiptTitle": "You're all set",
+  "@purchaseReceiptTitle": {
+    "description": "Purchase receipt title."
+  },
+  "purchaseReceiptSubtitle": "Your purchase was successful.",
+  "@purchaseReceiptSubtitle": {
+    "description": "Purchase receipt subtitle."
+  },
+  "purchaseReceiptProductName": "Lifetime hymnbook access",
+  "@purchaseReceiptProductName": {
+    "description": "Purchase receipt product name."
+  },
+  "purchaseReceiptPurchaseType": "One-time purchase",
+  "@purchaseReceiptPurchaseType": {
+    "description": "Purchase receipt purchase type."
+  },
+  "purchaseReceiptDeviceNote": "Unlocked on this device. Works offline.",
+  "@purchaseReceiptDeviceNote": {
+    "description": "Purchase receipt device note."
+  },
+  "purchaseReceiptOpen": "Open",
+  "@purchaseReceiptOpen": {
+    "description": "Purchase receipt open."
+  },
+  "unlockTitle": "Assemblies of God",
+  "@unlockTitle": {
+    "description": "Unlock title."
+  },
+  "unlockActiveSubtitle": "Full access on this device.",
+  "@unlockActiveSubtitle": {
+    "description": "Unlock active subtitle."
+  },
+  "catalogConnectTitle": "Download the hymnbook",
+  "@catalogConnectTitle": {
+    "description": "Catalog connect title."
+  },
+  "catalogConnectBody": "Connect to the internet once to save hymns on this device. After that you can sing without a connection.",
+  "@catalogConnectBody": {
+    "description": "Catalog connect body."
+  },
+  "catalogConnectRetry": "Try again",
+  "@catalogConnectRetry": {
+    "description": "Catalog connect retry."
+  },
+  "catalogConnectDownloading": "Saving hymns…",
+  "@catalogConnectDownloading": {
+    "description": "Catalog connect downloading."
+  },
+  "catalogConnectError": "Could not download hymns. Check your connection and try again.",
+  "@catalogConnectError": {
+    "description": "Catalog connect error."
+  },
+  "trialBannerBody": "Full access ends in {timeLeft}. After that, a one-time purchase is required.",
+  "@trialBannerBody": {
+    "placeholders": {
+      "timeLeft": {
+        "type": "String"
+      }
+    }
+  },
+  "trialBannerCta": "Unlock",
+  "@trialBannerCta": {
+    "description": "Trial banner cta."
+  },
+  "trialTimeDays": "{count} days",
+  "@trialTimeDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trialTimeHours": "{count} hours",
+  "@trialTimeHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trialTimeMinutes": "{count} minutes",
+  "@trialTimeMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfPageIndicator": "{page} / {total}",
+  "@pdfPageIndicator": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfPageLoading": "…",
+  "@pdfPageLoading": {
+    "description": "Pdf page loading."
+  },
+  "pdfPasswordRequiredTitle": "Password required",
+  "@pdfPasswordRequiredTitle": {
+    "description": "Pdf password required title."
+  },
+  "pdfPasswordLabel": "Password",
+  "@pdfPasswordLabel": {
+    "description": "Pdf password label."
+  },
+  "pdfPasswordIncorrect": "That password did not open the document",
+  "@pdfPasswordIncorrect": {
+    "description": "Pdf password incorrect."
+  },
+  "pdfPasswordOpen": "Open",
+  "@pdfPasswordOpen": {
+    "description": "Pdf password open."
+  },
+  "pdfPasswordUnsupportedBody": "This device cannot unlock password-protected sheet music in the app. Open it with another PDF reader.",
+  "@pdfPasswordUnsupportedBody": {
+    "description": "Pdf password unsupported body."
+  },
+  "pdfOpenCancelled": "Sheet music was not unlocked.",
+  "@pdfOpenCancelled": {
+    "description": "Pdf open cancelled."
+  },
+  "upgradeDialogTitle": "Update available",
+  "@upgradeDialogTitle": {
+    "description": "Upgrade dialog title."
+  },
+  "upgradeDialogBody": "A newer version of {appName} is ready, with the latest hymns and improvements.",
+  "@upgradeDialogBody": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeDialogPrompt": "You must update to keep using the app.",
+  "@upgradeDialogPrompt": {
+    "description": "Upgrade dialog prompt."
+  },
+  "upgradeDialogUpdate": "Update now",
+  "@upgradeDialogUpdate": {
+    "description": "Upgrade dialog update."
+  },
+  "upgradeDialogLater": "Not now",
+  "@upgradeDialogLater": {
+    "description": "Upgrade dialog later."
+  },
+  "upgradeDialogReleaseNotes": "What’s new",
+  "@upgradeDialogReleaseNotes": {
+    "description": "Upgrade dialog release notes."
+  },
+  "faqTitle": "FAQ",
+  "@faqTitle": {
+    "description": "Faq title."
+  },
+  "faqSubtitle": "How to use the app.",
+  "@faqSubtitle": {
+    "description": "Faq subtitle."
+  },
+  "faqUsageSection": "Using the app",
+  "@faqUsageSection": {
+    "description": "Faq usage section."
+  },
+  "faqPaymentSection": "Payment",
+  "@faqPaymentSection": {
+    "description": "Faq payment section."
+  },
+  "faqSearchQ": "How do I find a hymn?",
+  "@faqSearchQ": {
+    "description": "Faq search q."
+  },
+  "faqSearchA": "On the home list, tap Search and type a hymn number, title, lyrics, or author. You can also scroll the numbered list.",
+  "@faqSearchA": {
+    "description": "Faq search a."
+  },
+  "faqLanguageQ": "How do I switch English and French?",
+  "@faqLanguageQ": {
+    "description": "Faq language q."
+  },
+  "faqLanguageA": "Use the language toggle on the hymn list and on a hymn’s page. If a hymn is not yet available in the other language, you will see a short message.",
+  "@faqLanguageA": {
+    "description": "Faq language a."
+  },
+  "faqOfflineQ": "Can I use the app without internet?",
+  "@faqOfflineQ": {
+    "description": "Faq offline q."
+  },
+  "faqOfflineA": "All hymn lyrics are bundled with the app and work offline. Audio downloads the first time you open it, then stays on the device.",
+  "@faqOfflineA": {
+    "description": "Faq offline a."
+  },
+  "faqAudioQ": "How does audio work?",
+  "@faqAudioQ": {
+    "description": "Faq audio q."
+  },
+  "faqAudioA": "On a hymn page, open Lyrics to play or download audio. Files are stored on this device so you can use them later offline.",
+  "@faqAudioA": {
+    "description": "Faq audio a."
+  },
+  "faqProjectionQ": "What is Projection?",
+  "@faqProjectionQ": {
+    "description": "Faq projection q."
+  },
+  "faqProjectionA": "Projection shows verses and chorus as slides, including a fullscreen mode for a sanctuary screen or projector.",
+  "@faqProjectionA": {
+    "description": "Faq projection a."
+  },
+  "faqRemindersQ": "What are praise reminders?",
+  "@faqRemindersQ": {
+    "description": "Faq reminders q."
+  },
+  "faqRemindersA": "In Settings you can turn on two daily notifications (5:00 and 17:00) with encouragement and hymn suggestions. You can turn them off at any time.",
+  "@faqRemindersA": {
+    "description": "Faq reminders a."
+  },
+  "faqAnnouncementsQ": "What are important announcements?",
+  "@faqAnnouncementsQ": {
+    "description": "Faq announcements q."
+  },
+  "faqAnnouncementsA": "Optional push notifications about this app and hymnbook updates. Turn them off in Settings → Reminders. They are separate from the daily praise reminder.",
+  "@faqAnnouncementsA": {
+    "description": "Faq announcements a."
+  },
+  "faqTypographyQ": "Can I change the text size or font?",
+  "@faqTypographyQ": {
+    "description": "Faq typography q."
+  },
+  "faqTypographyA": "Yes. Settings → Appearance lets you pick brightness, hymn text size, and font, with a live preview.",
+  "@faqTypographyA": {
+    "description": "Faq typography a."
+  },
+  "faqTrialQ": "Is there a free preview?",
+  "@faqTrialQ": {
+    "description": "Faq trial q."
+  },
+  "faqTrialA": "Yes. After the hymnbook is saved on this device you have 1 hour of full access. After that, a one-time unlock is required. There is no subscription.",
+  "@faqTrialA": {
+    "description": "Faq trial a."
+  },
+  "faqRestoreQ": "I already paid. How do I restore access?",
+  "@faqRestoreQ": {
+    "description": "Faq restore q."
+  },
+  "faqRestoreA": "Open Unlock hymnbook in Settings (or the paywall) and tap Restore. On Google Play or the App Store, use the same store account. On the direct APK, sign in with the same Google account you used to pay.",
+  "@faqRestoreA": {
+    "description": "Faq restore a."
+  },
+  "faqOfflineAfterPurchaseQ": "Do I need internet after unlocking?",
+  "@faqOfflineAfterPurchaseQ": {
+    "description": "Faq offline after purchase q."
+  },
+  "faqOfflineAfterPurchaseA": "Yes. Lyrics are always offline. Downloaded audio and sheet music stay on the device too.",
+  "@faqOfflineAfterPurchaseA": {
+    "description": "Faq offline after purchase a."
+  },
+  "faqPriceQ": "Where is the price shown?",
+  "@faqPriceQ": {
+    "description": "Faq price q."
+  },
+  "faqPriceA": "The price comes from Google Play or the App Store and is shown on the unlock screen. It is a one-time purchase, not a recurring charge.",
+  "@faqPriceA": {
+    "description": "Faq price a."
+  },
+  "faqAdsQ": "Does the app show ads?",
+  "@faqAdsQ": {
+    "description": "Faq ads q."
+  },
+  "faqAdsA": "No. Assemblies of God does not show advertisements.",
+  "@faqAdsA": {
+    "description": "Faq ads a."
+  },
+  "rateAppTitle": "Rate the app",
+  "@rateAppTitle": {
+    "description": "Rate app title."
+  },
+  "rateAppSubtitle": "Leave a review on Google Play.",
+  "@rateAppSubtitle": {
+    "description": "Rate app subtitle."
+  },
+  "rateAppFailed": "Could not open the store listing. Try again later.",
+  "@rateAppFailed": {
+    "description": "Rate app failed."
+  },
+  "reportHymnTitle": "Report a hymn issue",
+  "@reportHymnTitle": {
+    "description": "Report hymn title."
+  },
+  "reportHymnSubtitle": "Email us about wrong lyrics, numbers, or translations.",
+  "@reportHymnSubtitle": {
+    "description": "Report hymn subtitle."
+  },
+  "reportHymnTooltip": "Report an issue with this hymn",
+  "@reportHymnTooltip": {
+    "description": "Report hymn tooltip."
+  },
+  "reportHymnEmailFailed": "Could not open email. Check that a mail app is installed.",
+  "@reportHymnEmailFailed": {
+    "description": "Report hymn email failed."
+  },
+  "reportHymnEmailSubjectGeneric": "Assemblies of God — hymn inconsistency",
+  "@reportHymnEmailSubjectGeneric": {
+    "description": "Report hymn email subject generic."
+  },
+  "reportHymnEmailBodyGeneric": "Please describe the problem (wrong lyrics, number, translation, audio, or score).\n\nHymn number:\nHymn title:\nLanguage:\nWhat is wrong:\n\nApp version: {version}",
+  "@reportHymnEmailBodyGeneric": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "reportHymnEmailSubject": "Assemblies of God — issue with hymn {number}",
+  "@reportHymnEmailSubject": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "reportHymnEmailBody": "Please describe the problem (wrong lyrics, number, translation, audio, or score).\n\nHymn number: {number}\nHymn title: {title}\nWhat is wrong:\n\nApp version: {version}",
+  "@reportHymnEmailBody": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutTitle": "About",
+  "@aboutTitle": {
+    "description": "About title."
+  },
+  "aboutSubtitle": "App information and version number.",
+  "@aboutSubtitle": {
+    "description": "About subtitle."
+  },
+  "aboutVersionLabel": "Version {version} ({build})",
+  "@aboutVersionLabel": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "build": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutBody": "Assemblies of God is the official hymnbook. All lyrics ship with the app and work fully offline. Audio downloads when you open it.",
+  "@aboutBody": {
+    "description": "About body."
+  },
+  "payWallContactSupport": "Payment problem? Contact support",
+  "@payWallContactSupport": {
+    "description": "Link on the payment dialog that emails support."
+  },
+  "payWallContactSupportSubject": "FGM Hymnals — payment problem",
+  "@payWallContactSupportSubject": {
+    "description": "Email subject when contacting support about a payment."
+  },
+  "payWallContactSupportBody": "Please describe what happened (error message, payment method, and whether you were charged).\n\nWhat happened:\n\nApp version: {version}",
+  "@payWallContactSupportBody": {
+    "description": "Email body when contacting support about a payment.",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

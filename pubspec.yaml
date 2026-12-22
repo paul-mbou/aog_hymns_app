@@ -1,7 +1,7 @@
 name: aog_hymns_app
-description: Assemblies of God hymnbook.
+description: Assemblies of God hymnbook for browsing lyrics offline, with audio and projection.
 publish_to: "none"
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.13.4
@@ -9,38 +9,64 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
-  flutter_riverpod: ^3.4.3
-  riverpod_annotation: ^4.0.3
-  google_fonts: ^8.1.0
-  shared_preferences: ^2.5.5
+  flutter_localizations:
+    sdk: flutter
+  google_fonts: ^9.0.0
+  shared_preferences: ^2.5.6
   path: ^1.9.1
   path_provider: ^2.1.6
-  firebase_core: ^4.11.0
-  cloud_firestore: ^6.6.0
+  flutter_riverpod: ^3.4.3
+  flutter_gutter: ^2.2.0
   audioplayers: ^6.8.1
-  pdfx_lite: ^3.11.0
-  open_file: ^3.5.11
-  dio: ^5.10.0
-  slang: ^4.8.1
-  slang_flutter: ^4.8.1
+  http: ^1.6.0
+  url_launcher: ^6.3.3
+  package_info_plus: ^10.2.2
+  in_app_review: ^2.0.12
+  upgrader: ^13.7.0
+  firebase_core: ^5.0.0
+  cloud_firestore: ^7.0.0
   flutter_html: ^3.0.0
-  lucide_icons_flutter: ^3.1.14
-  url_launcher: ^6.3.2
-  package_info_plus: ^10.2.0
+  open_file: ^4.0.0
+  lucide_icons_flutter: ^4.0.0
+  flutter_local_notifications: ^22.3.2
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  pdfx_lite: 3.9.0
+  firebase_messaging: ^17.0.0
+  firebase_auth: ^7.0.0
+  firebase_crashlytics: ^6.2.0
+  google_sign_in: ^7.2.0
+  in_app_purchase: ^3.3.1
+  flutter_secure_storage: ^11.2.0
+  crypto: ^3.0.7
+  logger: ^2.8.0
 
-dependency_overrides:
-  html: 0.15.4
-
+  intl: any
+  cupertino_ui: any
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  build_runner: ^2.15.1
-  riverpod_generator: ^4.0.4
-  riverpod_lint: ^3.1.4
+  flutter_launcher_icons: ^0.14.4
+
+dependency_overrides:
+  html: 0.15.4
 
 flutter:
+  # Generated l10n files are checked in and patched by ./scripts/gen_l10n.sh.
+  # Keep generate off so `flutter run` does not overwrite the patch.
+  generate: false
   uses-material-design: true
   assets:
     - assets/logo.png
+    - assets/logo_en.png
+    - assets/logo_fr.png
+    - assets/ag_hymns.json
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/app_icon_en.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direct_update_channel_name">Mises à jour</string>
+    <string name="direct_update_ready_title">Mise à jour prête</string>
+    <string name="direct_update_ready_body">Touchez pour installer la nouvelle version de Cantiques AD.</string>
+</resources>

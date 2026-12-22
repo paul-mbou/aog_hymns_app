@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direct_update_channel_name">App updates</string>
+    <string name="direct_update_ready_title">Update ready</string>
+    <string name="direct_update_ready_body">Tap to install the new version of AG Hymns.</string>
+</resources>

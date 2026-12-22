@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AG Hymns (direct - Debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_direct.dart",
+      "flutterMode": "debug",
+      "args": [
+        "--flavor",
+        "direct"
+      ]
+    },
+    {
+      "name": "AG Hymns (play - Debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_play.dart",
+      "flutterMode": "debug",
+      "args": [
+        "--flavor",
+        "play"
+      ]
+    },
+    {
+      "name": "AG Hymns (direct - Profile)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_direct.dart",
+      "flutterMode": "profile",
+      "args": [
+        "--flavor",
+        "direct"
+      ]
+    },
+    {
+      "name": "AG Hymns (direct - Release)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_direct.dart",
+      "flutterMode": "release",
+      "args": [
+        "--flavor",
+        "direct"
+      ]
+    },
+    {
+      "name": "AG Hymns (play - Release)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_play.dart",
+      "flutterMode": "release",
+      "args": [
+        "--flavor",
+        "play"
+      ]
+    }
+  ]
+}

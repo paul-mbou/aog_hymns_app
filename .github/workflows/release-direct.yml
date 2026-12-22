@@ -1,0 +1,56 @@
+name: Release Direct (APK → GitHub Releases)
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+concurrency:
+  group: release-direct-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CI: true
+  APK_GITHUB_REPOSITORY: paul-mbou/ag-hymns-apk
+  APK_GITHUB_TOKEN: ${{ secrets.APK_GITHUB_TOKEN }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Flutter pub get
+        run: flutter pub get
+
+      - name: Test
+        run: flutter test
+
+      - name: Build Direct Release APK
+        run: flutter build apk --release --flavor direct
+
+      - name: Publish APK to ag-hymns-apk
+        run: bash scripts/ci/publish-direct-github-release.sh
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: direct-apk
+          path: build/app/outputs/flutter-apk/app-direct-release.apk

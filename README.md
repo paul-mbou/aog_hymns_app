@@ -1,42 +1,34 @@
-# AOG Hymns
+# AG Hymns
 
 **Assemblies of God hymnbook for phone and projection.**
 Paroles, audio, partitions et mode projection, en anglais et en français.
 
-<p>
-  <img src="docs/portfolio/splash.png" alt="Ouverture" width="220">
-  <img src="docs/portfolio/home.png" alt="Liste" width="220">
-  <img src="docs/portfolio/settings.png" alt="Réglages" width="220">
-</p>
-
-Captures sur un Pixel 9. Le catalogue est vide tant que le projet Firebase AOG n'est pas branché.
-
-## What it does
-
-- Hymn list with search
-- Hymn page: lyrics, audio, sheet music
-- Projection mode for a sanctuary screen
-- Favorites and reading settings
-- English and French
-
-This app has its own Firebase project and reads the `songs` collection. It does not share a package id or a hymn cache with FGM Hymnals.
+Same experience as FGM Hymnals (list, detail, favorites, projection, settings), with an AG gold palette. Hymns are synced from Firestore (`ag_songs`), cached on the device, and fall back to the bundled `assets/ag_hymns.json` when offline on first launch. Songs are managed from the AG Hymns dashboard (`ag-hymns-dashboard`).
 
 ## Stack
 
-Flutter, Riverpod, Firebase (Firestore), Slang for the interface strings.
+Flutter, Riverpod, Flutter gen-l10n, Cloud Firestore (hymn catalog), local notifications / optional FCM.
+
+## Flavors
+
+Android defines two product flavors in `android/app/build.gradle.kts`:
+
+| Flavor | Application ID |
+|---|---|
+| `play` | `com.apps_industry.aog_hymns` |
+| `direct` | `com.apps_industry.aog_hymns.direct` |
+
+Because of these flavors, a plain `flutter run` cannot find the APK. Always pass a flavor on Android.
 
 ## Run
 
 ```bash
 flutter pub get
-dart run slang
-dart run build_runner build --delete-conflicting-outputs
-flutter run
+flutter gen-l10n
+flutter run --flavor play
 ```
 
-There is no flavor. `flutter run` is enough.
-
-The Firebase files in the repo are placeholders. Until they are replaced with a real project (`flutterfire configure`), the app opens on an empty setup state.
+Use `flutter run --flavor direct` for the `direct` variant.
 
 ## Author
 

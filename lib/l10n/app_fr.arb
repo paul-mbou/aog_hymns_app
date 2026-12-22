@@ -1,0 +1,408 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Assemblées de Dieu",
+  "hymnalsTitle": "Cantiques",
+  "appBrandTagline": "CANTIQUES • OFFICIEL",
+  "detailBrandTitle": "ASSEMBLÉES DE DIEU",
+  "detailBrandSubtitle": "Cantiques • Officiel",
+  "settingsTooltip": "Réglages",
+  "couldNotLoadHymns": "Impossible de charger les cantiques. Réessayez.",
+  "retry": "Réessayer",
+  "searchTitle": "Rechercher",
+  "searchHint": "Rechercher par numéro, titre, paroles ou auteur",
+  "scrollToTop": "Remonter en haut",
+  "favoritesTitle": "Favoris",
+  "favoritesEmpty": "Aucun favori pour le moment.\nAjoutez des cantiques depuis la liste pour les voir ici.",
+  "splashOrganizationName": "Assemblées de Dieu • Officiel",
+  "settingsTitle": "Réglages",
+  "navHome": "Accueil",
+  "navFavorites": "Favoris",
+  "navSettings": "Paramètres",
+  "languageFrench": "Français",
+  "languageEnglish": "English",
+  "hymnNoTranslation": "Ce cantique n’a pas encore de version dans l’autre langue.",
+  "allHymnsOffline": "TOUS LES CANTIQUES · HORS LIGNE",
+  "untitledHymn": "Sans titre",
+  "noSearchResults": "Aucun cantique ne correspond à votre recherche.",
+  "addToFavorites": "Ajouter aux favoris",
+  "removeFromFavorites": "Retirer des favoris",
+  "appearanceSection": "Apparence",
+  "remindersSection": "Rappels",
+  "praiseRemindersTitle": "Rappels de louange",
+  "praiseRemindersSubtitle": "Deux notifications par jour (5 h et 17 h) avec des encouragements et des cantiques adaptés à votre humeur.",
+  "fcmAnnouncementsTitle": "Annonces importantes",
+  "fcmAnnouncementsSubtitle": "Notifications pour les mises à jour de l’app et du recueil.",
+  "audioNowPlaying": "En lecture",
+  "audioReadyToPlay": "Prêt à lire",
+  "audioTapToDownload": "Appuyer pour télécharger",
+  "audioDownloading": "Téléchargement…",
+  "dataSection": "Données",
+  "legalSection": "Mentions légales",
+  "supportSection": "Soutien",
+  "settingsUnlockTitle": "Déverrouiller le recueil",
+  "settingsUnlockSubtitle": "Achat unique. Les cantiques restent disponibles hors ligne.",
+  "settingsUnlockActiveSubtitle": "Déverrouillé sur cet appareil.",
+  "privacyPolicyTitle": "Politique de confidentialité",
+  "privacyPolicySubtitle": "Comment nous collectons, utilisons et protégeons vos données.",
+  "privacyPolicyOpenFailed": "Impossible d'ouvrir la politique de confidentialité. Vérifiez votre connexion.",
+  "brightness": "Luminosité",
+  "themeLight": "Clair",
+  "themeSystem": "Système",
+  "themeDark": "Sombre",
+  "fontSize": "Taille du texte",
+  "fontSizePt": "{size} pt",
+  "fontPreviewSample": "Quel sauveur merveilleux, Jésus mon roi",
+  "fontFamily": "Police",
+  "refreshHymnsTitle": "Recharger les cantiques",
+  "refreshHymnsSubtitle": "Recharger le catalogue de cantiques inclus hors ligne.",
+  "clearDataTitle": "Effacer les données téléchargées",
+  "clearDataSubtitle": "Supprimer l’audio et les partitions téléchargés. Les paroles restent disponibles hors ligne.",
+  "clearDataDialogTitle": "Effacer les données téléchargées ?",
+  "clearDataDialogMessage": "Cela supprime l’audio et les partitions téléchargés. Les paroles restent sur cet appareil.",
+  "clear": "Effacer",
+  "cancel": "Annuler",
+  "hymnsUpdatedSuccess": "Catalogue de cantiques rechargé.",
+  "couldNotReachServer": "Impossible de joindre le serveur. Affichage des données en cache.",
+  "pullToRefreshHint": "Tirez vers le bas pour actualiser",
+  "downloadedDataCleared": "Données téléchargées effacées.",
+  "failedToClearData": "Échec de l'effacement. Veuillez réessayer.",
+  "lyricsTab": "Paroles",
+  "sheetMusicTab": "Partition",
+  "projectionTab": "Projection",
+  "songHistoryTab": "Histoire",
+  "songHistoryComingSoonTitle": "Histoire du chant bientôt disponible",
+  "songHistoryComingSoonBody": "L’histoire de ce cantique n’est pas encore disponible. Elle apparaîtra ici dès sa publication.",
+  "composedLabel": "Composé",
+  "keyLabel": "Tonalité",
+  "notAvailable": "N/D",
+  "chorusLabel": "Refrain :",
+  "chorusSectionLabel": "Refrain",
+  "verseLabel": "Couplet {number}",
+  "@verseLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "projectionFullscreenHint": "Mode plein écran pour vidéoprojecteur",
+  "projectionEmpty": "Aucune parole disponible pour la projection.",
+  "projectionSlideIndicator": "{current} / {total}",
+  "@projectionSlideIndicator": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "projectionTapToFullscreen": "Toucher pour le plein écran",
+  "closeProjection": "Fermer",
+  "pinchToZoom": "Pincer pour zoomer",
+  "pinchToZoomPdf": "Balayez sur le côté pour changer de page · pincer pour zoomer",
+  "sheetMusicHeading": "Partition",
+  "partitionSavedLocal": "Partition enregistrée localement. Touchez pour ouvrir dans une autre application.",
+  "partitionTapDownload": "Touchez pour télécharger la partition.",
+  "partitionNone": "Aucune partition disponible pour ce cantique.",
+  "openExternally": "Ouvrir en externe",
+  "download": "Télécharger",
+  "previousPage": "Page précédente",
+  "nextPage": "Page suivante",
+  "couldNotDisplayImage": "Impossible d'afficher cette image.",
+  "couldNotDisplayPdf": "Impossible d'afficher ce PDF.\n{error}",
+  "couldNotOpenFile": "Impossible d'ouvrir le fichier : {error}",
+  "downloadFailedGeneric": "Échec du téléchargement. Veuillez réessayer plus tard.",
+  "corruptFileRedownloading": "Fichier corrompu supprimé. Nouveau téléchargement…",
+  "audioCouldNotPlay": "Impossible de lire le fichier audio.",
+  "errorNoFileForHymn": "Aucun fichier disponible pour ce cantique pour le moment.",
+  "errorInvalidDownloadLink": "Le lien de téléchargement est invalide. Contactez le support.",
+  "errorNoInternet": "Pas de connexion Internet. Réessayez lorsque vous serez en ligne.",
+  "errorDownloadForbidden": "Téléchargement non autorisé. Le fichier est restreint.",
+  "errorFileNotFound": "Fichier introuvable. Il a peut-être été déplacé ou supprimé.",
+  "errorDownloadFailed": "Échec du téléchargement. Veuillez réessayer plus tard.",
+  "welcomeTitle": "Bienvenue à Sacred\nEchoes",
+  "welcomeSubtitle": "Explorez une vaste collection de cantiques et chants pour enrichir votre cheminement spirituel.",
+  "welcomeStartExploring": "Commencer",
+  "welcomeLogIn": "Connexion",
+  "labelAuthor": "Auteur :",
+  "labelKey": "Tonalité :",
+  "payWallTitle": "Garder le recueil",
+  "payWallBody": "Assemblées de Dieu inclut le recueil complet hors ligne.",
+  "payWallPurchase": "Déverrouiller le recueil",
+  "payWallAuthenticating": "Connexion…",
+  "payWallLoading": "Chargement…",
+  "payWallAlreadyPurchased": "Vous aviez déjà acheté ?",
+  "payWallAlreadyUnlockedTitle": "Recueil déverrouillé",
+  "payWallAlreadyUnlockedBody": "Merci pour votre achat. Tous les cantiques restent disponibles sur cet appareil, même sans internet.",
+  "payWallAlreadyUnlockedClose": "Compris",
+  "payWallRestore": "Restaurer les achats",
+  "payWallRestoreInProgress": "Restauration…",
+  "payWallStoreUnavailable": "Les achats intégrés ne sont pas disponibles sur cet appareil.",
+  "payWallProductLoadError": "Impossible de charger les informations du produit. Réessayez plus tard.",
+  "payWallProductNotFound": "Le produit d'achat n'est pas encore configuré dans la boutique.",
+  "payWallPurchaseStartFailed": "Impossible d'envoyer la demande de paiement. Vérifiez votre connexion internet et réessayez.",
+  "payWallPurchaseFailed": "Le paiement n'a pas pu être finalisé. Vérifiez votre connexion internet et que votre moyen de paiement dispose de fonds suffisants. En Mobile Money, validez la demande sur votre téléphone lorsque vous y êtes invité. Si le montant a été débité, attendez quelques minutes puis touchez Restaurer les achats avant de réessayer.",
+  "payWallRestoreFailed": "Impossible de restaurer les achats. Veuillez réessayer.",
+  "authRequired": "Connectez-vous d’abord avec Google.",
+  "deviceLimit": "Trop d’appareils pour ce compte. Contactez le support.",
+  "directAuthSignedIn": "Connecté. Vous pouvez déverrouiller ou restaurer.",
+  "directAuthSignedInAs": "Connecté en tant que {email}",
+  "@directAuthSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "directAuthGoogleCta": "Continuer avec Google",
+  "directAuthGoogleSubtitle": "Nécessaire pour déverrouiller et restaurer sur un nouvel appareil.",
+  "directAuthSignOut": "Se déconnecter",
+  "directAuthFailed": "Échec de la connexion. Veuillez réessayer.",
+  "directMoMoTitle": "Payer en Mobile Money",
+  "directMoMoSubtitle": "Choisissez votre opérateur et saisissez le numéro lié à votre portefeuille MoMo. Confirmez le paiement sur votre téléphone lorsque vous y êtes invité.",
+  "directMoMoOperatorLabel": "Opérateur Mobile Money",
+  "directMoMoPhoneLabel": "Numéro MoMo",
+  "directMoMoPhoneHint": "6XX XXX XXX",
+  "directMoMoPayCta": "Payer",
+  "directMoMoPayCtaWithAmount": "Payer - {amount}",
+  "@directMoMoPayCtaWithAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoInvalidPhone": "Saisissez un numéro mobile camerounais valide (9 chiffres commençant par 6).",
+  "directMoMoInvalidPhoneOperator": "Ce numéro ne correspond pas à {operator}. Vérifiez l’opérateur et le numéro.",
+  "@directMoMoInvalidPhoneOperator": {
+    "placeholders": {
+      "operator": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoProvidersFailed": "Impossible de charger les opérateurs. Vérifiez la connexion et réessayez.",
+  "directMoMoNoProviders": "Aucun opérateur Mobile Money n’est disponible pour votre compte.",
+  "directMoMoConfirmOnPhone": "Confirmez le paiement sur votre téléphone…",
+  "directMoMoConfirmCountdown": "Confirmez sur votre téléphone… {time} restantes",
+  "@directMoMoConfirmCountdown": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoWaitInitiating": "Envoi de la demande de paiement à votre opérateur…",
+  "directMoMoWaitInitiatingShort": "Envoi en cours…",
+  "directMoMoWaitUssd": "Regardez votre téléphone : une demande MoMo (USSD ou notification) devrait s'afficher. Saisissez votre code PIN pour valider.",
+  "directMoMoWaitUssdTime": "{time} restantes pour confirmer sur votre téléphone",
+  "@directMoMoWaitUssdTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoWaitVerifying": "Nous confirmons votre paiement auprès de l'opérateur. Comptez généralement 1 à 2 minutes — gardez l'application ouverte.",
+  "directMoMoWaitVerifyingShort": "Confirmation en cours…",
+  "directMoMoWaitVerifyingTime": "Vérification en cours… {time} restantes",
+  "@directMoMoWaitVerifyingTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "directMoMoTimeout": "La confirmation prend plus de temps que prévu. Si vous avez déjà validé sur votre téléphone, ne payez pas une deuxième fois : la vérification continue automatiquement en arrière-plan, ou touchez Restaurer les achats dans un instant.",
+  "directMoMoCancelled": "La demande Mobile Money a été annulée. Aucun montant n’a été débité — vous pouvez réessayer quand vous voulez.",
+  "directMoMoUnreachable": "Impossible de joindre le serveur de paiement. Vérifiez votre connexion internet — si vous avez déjà confirmé sur votre téléphone, la vérification reprendra automatiquement dès le retour du réseau.",
+  "softMigrateBody": "Payer en Mobile Money : installez l’édition Afrique.",
+  "softMigrateCta": "Télécharger",
+  "directUpdateTitle": "Mise à jour disponible",
+  "directUpdateBody": "Une nouvelle version est prête. Télécharger et installer maintenant ?",
+  "directUpdateLater": "Plus tard",
+  "directUpdateNow": "Mettre à jour",
+  "directUpdateDownloadingTitle": "Téléchargement de la mise à jour",
+  "directUpdateDownloadingBody": "Vous pouvez continuer à utiliser l’application. Le téléchargement se poursuit en arrière-plan, même si vous la fermez.",
+  "directUpdateProgress": "{percent} %",
+  "directUpdateWaitingNetwork": "En attente de connexion…",
+  "directUpdateHide": "Continuer en arrière-plan",
+  "directUpdateReadyTitle": "Mise à jour prête",
+  "directUpdateReadyBody": "La nouvelle version est téléchargée. L’installer maintenant ?",
+  "directUpdateInstall": "Installer",
+  "directUpdatePermissionTitle": "Autoriser les mises à jour",
+  "directUpdatePermissionBody": "Pour installer les mises à jour, autorisez cette application à installer des applications sur l’écran suivant, puis revenez ici.",
+  "directUpdateOpenSettings": "Ouvrir les réglages",
+  "directUpdateFailed": "La mise à jour n’a pas pu être téléchargée. Vérifiez votre connexion et réessayez, ou téléchargez-la depuis le site.",
+  "directUpdateInstallFailed": "La mise à jour n’a pas pu être installée. Réessayez, ou téléchargez-la depuis le site.",
+  "directUpdateRetry": "Réessayer",
+  "directUpdateWebsite": "Site web",
+  "directUninstallPlayTitle": "Supprimer l’ancienne app ?",
+  "directUninstallPlayBody": "Vous pouvez désinstaller la version Play Store « Assemblées de Dieu » pour libérer de l’espace.",
+  "directUninstallPlayCta": "Désinstaller",
+  "paymentProcessing": "Achat en cours…",
+  "paymentSuccessTitle": "Achats restaurés",
+  "paymentSuccessBody": "L'accès au recueil a été restauré sur cet appareil, y compris hors ligne.",
+  "paymentSuccessContinue": "Continuer",
+  "purchaseReceiptTitle": "C'est tout bon",
+  "purchaseReceiptSubtitle": "Votre achat a bien été enregistré.",
+  "purchaseReceiptProductName": "Accès à vie au recueil",
+  "purchaseReceiptPurchaseType": "Achat unique",
+  "purchaseReceiptDeviceNote": "Déverrouillé sur cet appareil. Fonctionne hors ligne.",
+  "purchaseReceiptOpen": "Ouvrir",
+  "unlockTitle": "Assemblées de Dieu",
+  "unlockActiveSubtitle": "Accès complet sur cet appareil.",
+  "catalogConnectTitle": "Télécharger le recueil",
+  "catalogConnectBody": "Connectez-vous une fois à internet pour enregistrer les cantiques sur cet appareil. Ensuite, vous pourrez chanter hors ligne.",
+  "catalogConnectRetry": "Réessayer",
+  "catalogConnectDownloading": "Enregistrement des cantiques…",
+  "catalogConnectError": "Impossible de télécharger les cantiques. Vérifiez la connexion et réessayez.",
+  "trialBannerBody": "L’accès complet se termine dans {timeLeft}. Ensuite, un achat unique sera nécessaire.",
+  "@trialBannerBody": {
+    "placeholders": {
+      "timeLeft": {
+        "type": "String"
+      }
+    }
+  },
+  "trialBannerCta": "Déverrouiller",
+  "trialTimeDays": "{count} jours",
+  "@trialTimeDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trialTimeHours": "{count} heures",
+  "@trialTimeHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trialTimeMinutes": "{count} minutes",
+  "@trialTimeMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pdfPageIndicator": "{page} / {total}",
+  "pdfPageLoading": "…",
+  "pdfPasswordRequiredTitle": "Mot de passe requis",
+  "pdfPasswordLabel": "Mot de passe",
+  "pdfPasswordIncorrect": "Ce mot de passe n’a pas ouvert le document",
+  "pdfPasswordOpen": "Ouvrir",
+  "pdfPasswordUnsupportedBody": "Cet appareil ne peut pas déverrouiller une partition protégée dans l’application. Ouvrez-la avec un autre lecteur PDF.",
+  "pdfOpenCancelled": "La partition n’a pas été déverrouillée.",
+  "upgradeDialogTitle": "Mise à jour disponible",
+  "upgradeDialogBody": "Une nouvelle version de {appName} est prête, avec les derniers cantiques et améliorations.",
+  "@upgradeDialogBody": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeDialogPrompt": "Vous devez mettre à jour pour continuer à utiliser l’application.",
+  "upgradeDialogUpdate": "Mettre à jour",
+  "upgradeDialogLater": "Pas maintenant",
+  "upgradeDialogReleaseNotes": "Nouveautés",
+  "faqTitle": "FAQ",
+  "faqSubtitle": "Comment utiliser l’application.",
+  "faqUsageSection": "Utilisation",
+  "faqPaymentSection": "Paiement",
+  "faqSearchQ": "Comment trouver un cantique ?",
+  "faqSearchA": "Sur la liste d’accueil, touchez Rechercher et saisissez un numéro, un titre, des paroles ou un auteur. Vous pouvez aussi faire défiler la liste numérotée.",
+  "faqLanguageQ": "Comment passer du français à l’anglais ?",
+  "faqLanguageA": "Utilisez le sélecteur de langue sur la liste et sur la page d’un cantique. Si la version n’existe pas encore dans l’autre langue, un court message s’affiche.",
+  "faqOfflineQ": "Puis-je utiliser l’app sans internet ?",
+  "faqOfflineA": "Toutes les paroles sont incluses dans l’application et fonctionnent hors ligne. L’audio se télécharge à la première ouverture, puis reste sur l’appareil.",
+  "faqAudioQ": "Comment fonctionne l’audio ?",
+  "faqAudioA": "Sur un cantique, l’onglet Paroles sert à écouter ou télécharger l’audio. Les fichiers restent sur l’appareil pour un usage hors ligne.",
+  "faqProjectionQ": "À quoi sert la projection ?",
+  "faqProjectionA": "La projection affiche couplets et refrain en diapositives, avec un mode plein écran pour un écran de salle ou un vidéoprojecteur.",
+  "faqRemindersQ": "Que sont les rappels de louange ?",
+  "faqRemindersA": "Dans Réglages, vous pouvez activer deux notifications quotidiennes (5 h et 17 h) d’encouragement et de suggestions de cantiques. Vous pouvez les désactiver à tout moment.",
+  "faqAnnouncementsQ": "Que sont les annonces importantes ?",
+  "faqAnnouncementsA": "Des notifications optionnelles sur cette application et les mises à jour du recueil. Désactivez-les dans Réglages → Rappels. Elles sont distinctes du rappel de louange quotidien.",
+  "faqTypographyQ": "Puis-je changer la taille ou la police du texte ?",
+  "faqTypographyA": "Oui. Réglages → Apparence permet de choisir la luminosité, la taille du texte des cantiques et la police, avec un aperçu en direct.",
+  "faqTrialQ": "Y a-t-il un essai gratuit ?",
+  "faqTrialA": "Oui. Une fois le recueil enregistré sur cet appareil, vous avez 1 heure d’accès complet. Ensuite, un déverrouillage unique est requis. Il n’y a pas d’abonnement.",
+  "faqRestoreQ": "J’ai déjà payé. Comment retrouver l’accès ?",
+  "faqRestoreA": "Ouvrez Déverrouiller le recueil dans Réglages (ou l’écran d’achat) puis Restaurer. Sur Google Play ou l’App Store, utilisez le même compte boutique. Sur l’APK direct, connectez-vous avec le même compte Google que lors du paiement.",
+  "faqOfflineAfterPurchaseQ": "Faut-il internet après le déverrouillage ?",
+  "faqOfflineAfterPurchaseA": "Oui. Les paroles sont toujours hors ligne. L’audio et les partitions téléchargés restent aussi sur l’appareil.",
+  "faqPriceQ": "Où voir le prix ?",
+  "faqPriceA": "Le prix vient de Google Play ou de l’App Store et s’affiche sur l’écran de déverrouillage. C’est un achat unique, pas un prélèvement récurrent.",
+  "faqAdsQ": "L’application affiche-t-elle des publicités ?",
+  "faqAdsA": "Non. Assemblées de Dieu n’affiche pas de publicité.",
+  "rateAppTitle": "Noter l’application",
+  "rateAppSubtitle": "Laisser un avis sur Google Play.",
+  "rateAppFailed": "Impossible d’ouvrir la fiche du store. Réessayez plus tard.",
+  "reportHymnTitle": "Signaler un cantique",
+  "reportHymnSubtitle": "Nous écrire en cas d’erreur de paroles, de numéro ou de traduction.",
+  "reportHymnTooltip": "Signaler un problème sur ce cantique",
+  "reportHymnEmailFailed": "Impossible d’ouvrir l’e-mail. Vérifiez qu’une application mail est installée.",
+  "reportHymnEmailSubjectGeneric": "Assemblées de Dieu — incohérence de cantique",
+  "reportHymnEmailBodyGeneric": "Décrivez le problème (paroles, numéro, traduction, audio ou partition).\n\nNuméro du cantique :\nTitre :\nLangue :\nCe qui ne va pas :\n\nVersion de l’app : {version}",
+  "@reportHymnEmailBodyGeneric": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "reportHymnEmailSubject": "Assemblées de Dieu — problème sur le cantique {number}",
+  "@reportHymnEmailSubject": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "reportHymnEmailBody": "Décrivez le problème (paroles, numéro, traduction, audio ou partition).\n\nNuméro du cantique : {number}\nTitre : {title}\nCe qui ne va pas :\n\nVersion de l’app : {version}",
+  "@reportHymnEmailBody": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutTitle": "À propos",
+  "aboutSubtitle": "Informations sur l’app et numéro de version.",
+  "aboutVersionLabel": "Version {version} ({build})",
+  "@aboutVersionLabel": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "build": {
+        "type": "String"
+      }
+    }
+  },
+  "aboutBody": "Assemblées de Dieu — le recueil officiel. Toutes les paroles sont incluses et fonctionnent hors ligne. L’audio se télécharge à l’ouverture.",
+  "payWallContactSupport": "Problème de paiement ? Contacter le support",
+  "payWallContactSupportSubject": "FGM Hymnals — problème de paiement",
+  "payWallContactSupportBody": "Décrivez ce qui s'est passé (message d'erreur, moyen de paiement, et si vous avez été débité).\n\nCe qui s'est passé :\n\nVersion de l'application : {version}",
+  "@payWallContactSupportBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

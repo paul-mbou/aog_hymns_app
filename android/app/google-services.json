@@ -1,19 +1,201 @@
 {
   "project_info": {
-    "project_number": "000000000000",
-    "project_id": "aog-hymns-placeholder",
-    "storage_bucket": "aog-hymns-placeholder.appspot.com"
+    "project_number": "1080412997001",
+    "project_id": "studio-2294305185-c0b44",
+    "storage_bucket": "studio-2294305185-c0b44.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "mobilesdk_app_id": "1:1080412997001:android:c6e00553bf82e92e124d58",
         "android_client_info": {
           "package_name": "com.apps_industry.aog_hymns"
         }
       },
-      "api_key": [{ "current_key": "placeholder" }],
-      "services": { "appinvite_service": { "other_platform_oauth_client": [] } }
+      "oauth_client": [
+        {
+          "client_id": "1080412997001-pngv4j5cn69p8g1mprk6c3hjtja07pbq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.apps_industry.aog_hymns",
+            "certificate_hash": "5d76c6ca42adca7ee89d8c8d1279afb7de3bf4e1"
+          }
+        },
+        {
+          "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp45fWb7cCAmrT2kWkCQpNvWVlfCZd9Ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1080412997001-67eq7mgr9lhgdc0dpm5c56dr4qcg7imr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fgmLyricsApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080412997001:android:08418895f2c04efe124d58",
+        "android_client_info": {
+          "package_name": "com.apps_industry.aog_hymns.direct"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1080412997001-umc3actl36g4m0shj41gu9gpdbk6e4ji.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.apps_industry.aog_hymns.direct",
+            "certificate_hash": "5d76c6ca42adca7ee89d8c8d1279afb7de3bf4e1"
+          }
+        },
+        {
+          "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp45fWb7cCAmrT2kWkCQpNvWVlfCZd9Ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1080412997001-67eq7mgr9lhgdc0dpm5c56dr4qcg7imr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fgmLyricsApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080412997001:android:a75c7e02f3f4e355124d58",
+        "android_client_info": {
+          "package_name": "com.apps_industry.fgm_lyrics"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1080412997001-ci6gvap96s6t75t9n1dutqkor73s971h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.apps_industry.fgm_lyrics",
+            "certificate_hash": "3fa6aebbe7212ff22faeda6d61acfb0ceb6e32e5"
+          }
+        },
+        {
+          "client_id": "1080412997001-e8ussvt5liq6339kav2mmtfe8hi3n4d0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.apps_industry.fgm_lyrics",
+            "certificate_hash": "283579b439aed64d8d1def5b6a010ec72603b039"
+          }
+        },
+        {
+          "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp45fWb7cCAmrT2kWkCQpNvWVlfCZd9Ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1080412997001-67eq7mgr9lhgdc0dpm5c56dr4qcg7imr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fgmLyricsApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080412997001:android:5f52c5338ac8efe0124d58",
+        "android_client_info": {
+          "package_name": "com.apps_industry.fgm_lyrics.direct"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1080412997001-kb8sq9v9n4h8foia1o0i8gfp7k097q0p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.apps_industry.fgm_lyrics.direct",
+            "certificate_hash": "3fa6aebbe7212ff22faeda6d61acfb0ceb6e32e5"
+          }
+        },
+        {
+          "client_id": "1080412997001-o09g65b84bomhijatifj5l6kvp77jqe3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.apps_industry.fgm_lyrics.direct",
+            "certificate_hash": "5d76c6ca42adca7ee89d8c8d1279afb7de3bf4e1"
+          }
+        },
+        {
+          "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp45fWb7cCAmrT2kWkCQpNvWVlfCZd9Ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1080412997001-obtkltt61tmnj43jjc0diqv58159s2pf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1080412997001-67eq7mgr9lhgdc0dpm5c56dr4qcg7imr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fgmLyricsApp"
+              }
+            }
+          ]
+        }
+      }
     }
   ],
   "configuration_version": "1"
