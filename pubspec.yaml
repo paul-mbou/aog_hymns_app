@@ -1,7 +1,7 @@
 name: aog_hymns_app
 description: Assemblies of God hymnbook for browsing lyrics offline, with audio and projection.
 publish_to: "none"
-version: 1.0.1+2
+version: 1.0.2+3
 
 environment:
   sdk: ^3.13.4

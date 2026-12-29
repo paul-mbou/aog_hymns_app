@@ -157,56 +157,97 @@ class DirectPaymentsClient {
     return id;
   }
 
+  /// Cameroon MoMo operators shown when Payunit returns an empty list.
+  static const List<MoMoProvider> cameroonMoMoFallback = [
+    MoMoProvider(shortcode: 'CM_MTNMOMO', name: 'MTN Mobile Money'),
+    MoMoProvider(shortcode: 'CM_ORANGE', name: 'Orange Money'),
+  ];
+
   Future<String?> fetchFormattedPrice() async {
-    final uri = Uri.parse('$baseUrl/payments/product');
+    // Authoritative AOG price is local; never display a shared FGM catalog amount.
+    final uri = Uri.parse('$baseUrl/payments/product').replace(
+      queryParameters: {'orderId': IapConfig.premiumProductId},
+    );
     try {
       final res = await _get(uri);
-      if (res.statusCode != 200) return IapConfig.fixedFormattedPrice;
-      final body = _decodeJsonMap(res.body);
-      return (body?['formatted'] as String?) ?? IapConfig.fixedFormattedPrice;
+      if (res.statusCode == 200) {
+        final body = _decodeJsonMap(res.body);
+        final amount = body?['amountMinor'];
+        final formatted = body?['formatted'] as String?;
+        if (amount == IapConfig.fixedPriceXaf &&
+            formatted != null &&
+            formatted.isNotEmpty) {
+          return formatted;
+        }
+      }
     } catch (e, st) {
       paymentApiLog.recordFailure('payment.product.failed', e, st);
-      return IapConfig.fixedFormattedPrice;
     }
+    return IapConfig.fixedFormattedPrice;
   }
 
   Future<List<MoMoProvider>> fetchProviders({String country = 'CM'}) async {
     final token = await _requireToken();
-    final uri = Uri.parse(
-      '$baseUrl/payments/providers',
-    ).replace(queryParameters: {'country': country});
-    final res = await _getWithAuthRetry(
-      uri,
-      token: token,
-      includeDeviceId: true,
+    final uri = Uri.parse('$baseUrl/payments/providers').replace(
+      queryParameters: {
+        'country': country,
+        'orderId': IapConfig.premiumProductId,
+      },
     );
-    if (res.statusCode == 401) {
-      throw DirectPaymentsException('auth_required');
-    }
-    if (res.statusCode != 200) {
-      throw DirectPaymentsException(
-        'providers_failed',
-        detail: '${res.statusCode}',
+    try {
+      final res = await _getWithAuthRetry(
+        uri,
+        token: token,
+        includeDeviceId: true,
       );
+      if (res.statusCode == 401) {
+        throw DirectPaymentsException('auth_required');
+      }
+      if (res.statusCode != 200) {
+        paymentApiLog.warn('payment.providers.httpError', {
+          'status': res.statusCode,
+        });
+        return _providersForCountry(country, const []);
+      }
+      final body = _decodeJsonMap(res.body);
+      final raw = body?['providers'] as List<dynamic>? ?? [];
+      final all = raw
+          .whereType<Map<String, dynamic>>()
+          .map(
+            (p) => MoMoProvider(
+              shortcode: p['shortcode'] as String? ?? '',
+              name: p['name'] as String? ?? '',
+              logoUrl: p['logo'] as String?,
+            ),
+          )
+          .where((p) => p.shortcode.isNotEmpty && p.name.isNotEmpty)
+          .toList();
+      final providers = _providersForCountry(country, all);
+      paymentApiLog.step('payment.providers.loaded', {
+        'count': providers.length,
+      });
+      return providers;
+    } on DirectPaymentsException {
+      rethrow;
+    } catch (e, st) {
+      paymentApiLog.recordFailure('payment.providers.failed', e, st);
+      return _providersForCountry(country, const []);
     }
-    final body = _decodeJsonMap(res.body);
-    final raw = body?['providers'] as List<dynamic>? ?? [];
-    final all = raw
-        .whereType<Map<String, dynamic>>()
-        .map(
-          (p) => MoMoProvider(
-            shortcode: p['shortcode'] as String? ?? '',
-            name: p['name'] as String? ?? '',
-            logoUrl: p['logo'] as String?,
-          ),
-        )
-        .where((p) => p.shortcode.isNotEmpty && p.name.isNotEmpty)
+  }
+
+  List<MoMoProvider> _providersForCountry(
+    String country,
+    List<MoMoProvider> all,
+  ) {
+    final upper = country.toUpperCase();
+    final filtered = all
+        .where((p) => p.shortcode.toUpperCase().startsWith('${upper}_'))
         .toList();
-    final cm = all.where((p) => p.shortcode.startsWith('CM_')).toList();
-    final providers = cm.isNotEmpty ? cm : all;
-    paymentApiLog.step('payment.providers.loaded', {'count': providers.length});
-    if (providers.isEmpty) {
-      paymentApiLog.warn('payment.providers.empty');
+    final providers = filtered.isNotEmpty ? filtered : all;
+    if (providers.isNotEmpty) return providers;
+    if (upper == 'CM') {
+      paymentApiLog.warn('payment.providers.usingCameroonFallback');
+      return cameroonMoMoFallback;
     }
     return providers;
   }
@@ -550,7 +591,9 @@ class DirectPaymentsClient {
       paymentApiLog.step('payment.restore.skippedNoAuth');
       return false;
     }
-    final uri = Uri.parse('$baseUrl/entitlements/me');
+    final uri = Uri.parse('$baseUrl/entitlements/me').replace(
+      queryParameters: {'orderId': IapConfig.premiumProductId},
+    );
     final res = await _getWithAuthRetry(
       uri,
       token: token,
@@ -566,8 +609,14 @@ class DirectPaymentsClient {
       return false;
     }
     final body = _decodeJsonMap(res.body);
-    final premium = body?['premium'] == true;
-    paymentApiLog.step('payment.restore.result', {'premium': premium});
+    final products = body?['products'];
+    // Require an explicit AOG product grant — never inherit FGM `premium: true`.
+    final premium =
+        products is Map && products[IapConfig.premiumProductId] == true;
+    paymentApiLog.step('payment.restore.result', {
+      'premium': premium,
+      'product': IapConfig.premiumProductId,
+    });
     if (premium) {
       await _pendingStore.write(null);
       _openPaymentKey = null;

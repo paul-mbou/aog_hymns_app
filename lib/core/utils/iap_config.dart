@@ -16,12 +16,12 @@ class IapConfig {
 
   static const Set<String> productIds = {premiumProductId};
 
-  /// Unlock flag stored in Keystore / Keychain.
-  static const String purchaseStatusKey = 'iap_premium_purchased';
+  /// Unlock flag stored in Keystore / Keychain (AOG-specific; never reuse FGM).
+  static const String purchaseStatusKey = 'iap_aog_premium_purchased';
 
   /// Trial start timestamp in milliseconds since epoch.
   /// Kept for migration of older installs; free preview is disabled.
-  static const String trialStartedAtKey = 'trial_started_at_ms';
+  static const String trialStartedAtKey = 'aog_trial_started_at_ms';
 
   /// Free preview length. Zero = unlock required immediately.
   static const Duration trialDuration = Duration.zero;
